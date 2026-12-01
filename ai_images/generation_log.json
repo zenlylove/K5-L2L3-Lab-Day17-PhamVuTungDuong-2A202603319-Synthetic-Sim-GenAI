@@ -1,0 +1,353 @@
+{
+ "g1_01.png": {
+  "raw": "g1_01.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, yellow school bus parked at curb, houses and shops, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 1001,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g1_02.png": {
+  "raw": "g1_03.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, yellow school bus parked at curb, houses and shops, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 1003,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g1_03.png": {
+  "raw": "g1_04.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, yellow school bus parked at curb, houses and shops, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 1004,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g1_04.png": {
+  "raw": "g1_05.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, yellow school bus parked at curb, houses and shops, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 1005,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g1_05.png": {
+  "raw": "g1_06.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, yellow school bus parked at curb, houses and shops, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 1006,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g2_01.png": {
+  "raw": "g2_01.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Hanoi street at night, heavy rain, a pedestrian in raincoat walking across the road in front of the car, wet road reflections, street lights, a car ahead, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 2001,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g2_02.png": {
+  "raw": "g2_02.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Hanoi street at night, heavy rain, a pedestrian in raincoat walking across the road in front of the car, wet road reflections, street lights, a car ahead, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 2002,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g2_03.png": {
+  "raw": "g2_04.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Hanoi street at night, heavy rain, a pedestrian in raincoat walking across the road in front of the car, wet road reflections, street lights, a car ahead, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 2004,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g2_04.png": {
+  "raw": "g2_05.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Hanoi street at night, heavy rain, a pedestrian in raincoat walking across the road in front of the car, wet road reflections, street lights, a car ahead, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 2005,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g2_05.png": {
+  "raw": "g2_06.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Hanoi street at night, heavy rain, a pedestrian in raincoat walking across the road in front of the car, wet road reflections, street lights, a car ahead, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 2006,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g3_01.png": {
+  "raw": "g3_00.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, tube houses, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view",
+  "seed": 3000,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g3_02.png": {
+  "raw": "g3_01.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, tube houses, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 3001,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g3_03.png": {
+  "raw": "g3_02.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, tube houses, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 3002,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g3_04.png": {
+  "raw": "g3_03.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, tube houses, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 3003,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g3_05.png": {
+  "raw": "g3_04.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, tube houses, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 3004,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g3_06.png": {
+  "raw": "g3_05.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, tube houses, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 3005,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g4_01.png": {
+  "raw": "g4_00.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese city road in dense fog, a bus and two cars driving ahead on the road, a person walking on the roadside, morning, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 4000,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g4_02.png": {
+  "raw": "g4_01.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese city road in dense fog, a bus and two cars driving ahead on the road, a person walking on the roadside, morning, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 4001,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g4_03.png": {
+  "raw": "g4_03.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese city road in dense fog, a bus and two cars driving ahead on the road, a person walking on the roadside, morning, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 4003,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g4_04.png": {
+  "raw": "g4_04.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese city road in dense fog, a bus and two cars driving ahead on the road, a person walking on the roadside, morning, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 4004,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g4_05.png": {
+  "raw": "g4_05.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese city road in dense fog, a bus and two cars driving ahead on the road, a person walking on the roadside, morning, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 4005,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g4_06.png": {
+  "raw": "g4_06.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo, Vietnamese city road in dense fog, a bus and two cars driving ahead on the road, a person walking on the roadside, morning, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 4006,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g5_01.png": {
+  "raw": "g5_00.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo taken from inside a car, crowded Vietnamese city street at rush hour, city bus and cars in traffic jam right ahead, pedestrians on sidewalk, Ho Chi Minh City, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 5000,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g5_02.png": {
+  "raw": "g5_01.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo taken from inside a car, crowded Vietnamese city street at rush hour, city bus and cars in traffic jam right ahead, pedestrians on sidewalk, Ho Chi Minh City, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 5001,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g5_03.png": {
+  "raw": "g5_03.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo taken from inside a car, crowded Vietnamese city street at rush hour, city bus and cars in traffic jam right ahead, pedestrians on sidewalk, Ho Chi Minh City, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 5003,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g5_04.png": {
+  "raw": "g5_04.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo taken from inside a car, crowded Vietnamese city street at rush hour, city bus and cars in traffic jam right ahead, pedestrians on sidewalk, Ho Chi Minh City, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 5004,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ },
+ "g5_05.png": {
+  "raw": "g5_06.png",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "prompt": "dashcam photo taken from inside a car, crowded Vietnamese city street at rush hour, city bus and cars in traffic jam right ahead, pedestrians on sidewalk, Ho Chi Minh City, realistic photo, wide angle, eye level from car hood, sharp focus, high detail",
+  "negative": "cartoon, painting, illustration, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, lowres, text, watermark, logo, aerial view, top-down view, drone shot, motion blur, long exposure, empty road",
+  "seed": 5006,
+  "steps": 25,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ]
+ }
+}
